@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Putri Rama Afdiyanti - Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .projects-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .project-card-custom {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 3rem;
+            max-width: 900px;
+            width: 100%;
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card-custom:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Frame khusus untuk menampung gambar mockup HP agar tidak terlalu besar */
+        .phone-mockup-container {
+            flex: 0 0 240px; /* Mengunci lebar gambar mockup agar pas */
+            max-height: 500px;
+            overflow-y: auto; /* Jika gambar terlalu panjang, user bisa men-scroll mockupnya (opsional) */
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            border: 6px solid #222; /* Efek bezel handphone */
+            background: #f4f4f4;
+            display: block;
+        }
+
+        .phone-mockup-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .project-info-custom {
+            flex: 1;
+        }
+
+        .project-info-custom h3 {
+            font-size: 1.8rem;
+            color: #111;
+            margin-bottom: 1rem;
+        }
+
+        .project-info-custom p {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .project-tags {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tag {
+            background: #eef2f7;
+            color: #333;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Responsif untuk tampilan mobile/HP */
+        @media (max-width: 768px) {
+            .project-card-custom {
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.5rem;
+            }
+            .phone-mockup-container {
+                flex: none;
+                width: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Putri Rama Afdiyanti</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <img src="assets/images/profile.jpg" alt="Profile Picture" class="profile-img">
+            <h1>Mobile Frontend Developer & UI/UX Enthusiast</h1>
+            <p>Saya menjembatani kode yang efisien dengan desain yang berpusat pada pengguna. Saat ini berfokus membangun pengalaman aplikasi mobile yang interaktif, bersih, dan berdampak nyata.</p>
+            <a href="assets/cv/Putri_Rama_Afdiyanti_CV.pdf" class="btn" download>Unduh CV</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Saya</h2>
+           <p>Saya adalah mahasiswa yang memiliki minat mendalam dalam bidang UI/UX design, mobile frontend development, dan teknologi web. Saat ini, saya sedang mengasah kemampuan melalui program Magang & Studi Independen di Infinite Learning dengan fokus pada Mobile App Development & UI/UX Design.</p>
+
+<p>Dalam kerja tim, saya sering mengambil peran sebagai Hacker (Frontend Developer) yang bertanggung jawab membangun antarmuka aplikasi yang responsif dan fungsional. Didukung dengan pengalaman dalam merancang wireframe serta prototipe yang intuitif, saya selalu memastikan setiap produk digital memiliki tampilan yang menarik, bersih, dan ramah pengguna (user-friendly).</p>
+
+            <h3 style="margin-top: 2rem; text-align: left;">Keahlian</h3>
+            <ul style="text-align: left; display: inline-block;">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Java</li>
+                <li>MySQL</li>
+                <li>Web Development</li>
+                <li>UI/UX Design (Wireframing & Prototyping)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Proyek Utama</h2>
+            <div class="projects-grid">
+                <div class="project-card-custom">
+                    <div class="phone-mockup-container">
+                        <img src="assets/images/Home KERIS.png" alt="Tampilan Aplikasi KERIS">
+                    </div>
+                    
+                    <div class="project-info-custom">
+                        <h3>KERIS (Knowledge & Experiences Roadmap for IT Student)</h3>
+                        <p style="margin-bottom: 1rem;">
+                            Aplikasi mobile inovatif yang dirancang khusus untuk memandu siswa, mahasiswa, dan <em>fresh graduate</em> yang masih bingung menentukan arah karier mereka di industri IT. Aplikasi ini memberikan rekomendasi jalur belajar (<em>roadmap</em>) berdasarkan minat dan bakat pengguna.
+                        </p>
+                        <p>
+                            <strong>Kontribusi Saya:</strong> Bertanggung jawab penuh sebagai <strong>Hacker (Mobile Frontend Developer)</strong> yang mengonversi rancangan desain menjadi kode antarmuka yang dinamis, serta ikut membantu menyusun konsep <strong>Wireframing & Prototyping</strong> aplikasi.
+                        </p>
+                        
+                        <div class="project-tags">
+                            <span class="tag">Infinite Learning Project</span>
+                            <span class="tag">Mobile Frontend</span>
+                            <span class="tag">UI/UX Design</span>
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container" style="text-align: center; max-width: 600px; margin: 0 auto;">
+            <h2>Hubungi Saya</h2>
+            
+            <!-- Kalimat Ajakan Kolaborasi -->
+            <p style="font-size: 1.1rem; color: #555; margin-bottom: 2rem; line-height: 1.6;">
+                Saya selalu terbuka untuk peluang magang, kolaborasi proyek pengembangan aplikasi mobile (Flutter), diskusi desain UI/UX, atau sekadar berjejaring untuk bertukar ide. Jangan ragu untuk menyapa dan hubungi saya melalui saluran di bawah ini!
+            </p>
+            
+            <!-- Daftar Kontak dengan Ikon -->
+            <div class="contact-links" style="text-align: left; display: inline-block; font-size: 1.05rem; line-height: 2;">
+                <p><i class="fas fa-envelope" style="color: #002d62; margin-right: 10px; width: 20px;"></i> Email: <a href="mailto:afdiyantiputrirama@gmail.com" style="color: #002d62; font-weight: 500;">afdiyantiputrirama@gmail.com</a></p>
+                <p><i class="fas fa-phone" style="color: #002d62; margin-right: 10px; width: 20px;"></i> Telepon: <a href="tel:+6282160410377" style="color: #002d62; font-weight: 500;">+62 821-6041-0377</a></p>
+                <p><i class="fab fa-linkedin" style="color: #002d62; margin-right: 10px; width: 20px;"></i> LinkedIn: <a href="https://www.linkedin.com/in/putri-rama-afdiyanti-143152276" target="_blank" style="color: #002d62; font-weight: 500;">Putri Rama Afdiyanti</a></p>
+                <p><i class="fab fa-github" style="color: #002d62; margin-right: 10px; width: 20px;"></i> GitHub: <a href="https://github.com/afdiyantiputrirama-droid" target="_blank" style="color: #002d62; font-weight: 500;">afdiyantiputrirama-droid</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Putri Rama Afdiyanti. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
